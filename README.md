@@ -4,8 +4,7 @@
 
 **Idiomatic C# primitives for results, errors and guard clauses.**
 
-[![NuGet](https://img.shields.io/nuget/v/SharpGuard?label=NuGet&style=flat-square)](https://www.nuget.org/packages/SharpGuard)
-[![Build](https://img.shields.io/github/actions/workflow/status/lovinglovey/SharpGuard/main/ci.yml?label=CI&style=flat-square)](https://github.com/lovinglovey/SharpGuard/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/lovinglovey/SharpGuard/main/ci.yml?label=CI&style=flat-square)](https://github.com/lovinglovey/SharpGuard/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/lovinglovey/SharpGuard?label=License&style=flat-square)](LICENSE)
 [![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%209.0%20%7C%2010.0-512BD4?style=flat-square)](https://dotnet.microsoft.com/)
 
@@ -33,6 +32,10 @@ SharpGuard gives both a first-class, explicit representation.
 ```bash
 dotnet add package SharpGuard
 ```
+
+> **Note** — the NuGet package is not published yet. Build it locally with
+> `dotnet pack src/SharpGuard/SharpGuard.csproj -c Release`, or clone and reference the
+> project directly.
 
 ---
 
