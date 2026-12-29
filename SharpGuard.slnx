@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SharpGuard/SharpGuard.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SharpGuard.Tests/SharpGuard.Tests.csproj" />
+  </Folder>
+</Solution>
